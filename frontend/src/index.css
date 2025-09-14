@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the app */
+.todo-item {
+  @apply bg-white rounded-lg shadow-md p-4 mb-3 border-l-4 border-blue-500;
+}
+
+.todo-completed {
+  @apply border-l-4 border-green-500 bg-gray-50;
+}
+
+.btn-primary {
+  @apply bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg transition-colors;
+}
+
+.btn-secondary {
+  @apply bg-gray-500 hover:bg-gray-600 text-white px-3 py-1 rounded text-sm transition-colors;
+}
+
+.btn-danger {
+  @apply bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded text-sm transition-colors;
+}
+
+.btn-success {
+  @apply bg-green-500 hover:bg-green-600 text-white px-3 py-1 rounded text-sm transition-colors;
+}
